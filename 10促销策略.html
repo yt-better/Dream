@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+<script>
+    // 立即恢复，无闪烁
+    if (localStorage.getItem('sidebarCollapsed') === '1') {
+        document.body.classList.add('sidebar-collapsed');
+    }
+</script>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <button class="toggle-btn" onclick="toggleSidebar()">
+            <img src="menu.svg" alt="菜单">
+        </button>
+        <span class="logo-text" onclick="toggleSidebar()">Dream</span>
+        <span class="system-time" id="systemTime"></span>
+    </div>
+
+    <nav class="sidebar-nav">
+        <ul>
+            <li><a href="index.html"><img src="home.svg" class="nav-icon" alt=""><span class="nav-text">首页</span></a></li>
+            <li><a href="1市场营销导论.html"><img src="book.svg" class="nav-icon" alt=""><span class="nav-text">市场营销导论</span></a></li>
+            <li><a href="2市场营销环境.html"><img src="env.svg" class="nav-icon" alt=""><span class="nav-text">市场营销环境</span></a></li>
+            <li><a href="3消费者行为分析.html"><img src="consumer.svg" class="nav-icon" alt=""><span class="nav-text">消费者行为分析</span></a></li>
+            <li><a href="4竞争性市场营销战略.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">竞争战略</span></a></li>
+            <li><a href="5市场调查与预测.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">市场调查与预测</span></a></li>
+            <li><a href="6目标市场营销战略.html"><img src="target.svg" class="nav-icon" alt=""><span class="nav-text">目标市场营销战略</span></a></li>
+            <li><a href="7产品策略.html"><img src="box.svg" class="nav-icon" alt=""><span class="nav-text">产品策略</span></a></li>
+            <li><a href="8定价策略.html"><img src="price.svg" class="nav-icon" alt=""><span class="nav-text">定价策略</span></a></li>
+            <li><a href="9分销渠道策略.html"><img src="truck.svg" class="nav-icon" alt=""><span class="nav-text">分销渠道策略</span></a></li>
+            <li  class="active"><a href="10促销策略.html"><img src="promo.svg" class="nav-icon" alt=""><span class="nav-text">促销策略</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>&copy; 2026</p>
+        <p>致谢LJM提供笔记</p>
+    </div>
+</aside>
+
+<button class="expand-btn" id="expandBtn" onclick="toggleSidebar()">
+    <img src="menu.svg" alt="展开">
+</button>
+
+<main class="main-content" id="mainContent">
+    <h1>十、促销策略</h1>
+    <hr>
+
+    <div class="toc-section">
+        <h2>1.促销与促销组合策略</h2>
+        <div class="toc-list">
+
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>2.整合营销沟通</h2>
+        <div class="toc-list">
+
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>3.广告</h2>
+        <div class="toc-list">
+
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>4.人员销售</h2>
+        <div class="toc-list">
+
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>5.营业推广</h2>
+        <div class="toc-list">
+
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>6.公共关系</h2>
+        <div class="toc-list">
+
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>7.数字时代的沟通</h2>
+        <div class="toc-list">
+
+        </div>
+    </div>
+
+    <h1><a href="index.html" class="toc-item">本章节知识点轮空 返回目录页</a></h1>
+
+</main>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="返回顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+</body>
+</html>

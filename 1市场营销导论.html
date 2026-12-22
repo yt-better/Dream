@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title> Dream</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+<script>
+    // 立即恢复，无闪烁
+    if (localStorage.getItem('sidebarCollapsed') === '1') {
+        document.body.classList.add('sidebar-collapsed');
+    }
+</script>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <button class="toggle-btn" onclick="toggleSidebar()">
+            <img src="menu.svg" alt="菜单">
+        </button>
+        <span class="logo-text" onclick="toggleSidebar()">Dream</span>
+        <span class="system-time" id="systemTime"></span>
+    </div>
+
+    <nav class="sidebar-nav">
+        <ul>
+            <li><a href="index.html"><img src="home.svg" class="nav-icon" alt=""><span class="nav-text">首页</span></a></li>
+            <li class="active"><a href="1市场营销导论.html"><img src="book.svg" class="nav-icon" alt=""><span class="nav-text">市场营销导论</span></a></li>
+            <li><a href="2市场营销环境.html"><img src="env.svg" class="nav-icon" alt=""><span class="nav-text">市场营销环境</span></a></li>
+            <li><a href="3消费者行为分析.html"><img src="consumer.svg" class="nav-icon" alt=""><span class="nav-text">消费者行为分析</span></a></li>
+            <li><a href="4竞争性市场营销战略.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">竞争战略</span></a></li>
+            <li><a href="5市场调查与预测.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">市场调查与预测</span></a></li>
+            <li><a href="6目标市场营销战略.html"><img src="target.svg" class="nav-icon" alt=""><span class="nav-text">目标市场营销战略</span></a></li>
+            <li><a href="7产品策略.html"><img src="box.svg" class="nav-icon" alt=""><span class="nav-text">产品策略</span></a></li>
+            <li><a href="8定价策略.html"><img src="price.svg" class="nav-icon" alt=""><span class="nav-text">定价策略</span></a></li>
+            <li><a href="9分销渠道策略.html"><img src="truck.svg" class="nav-icon" alt=""><span class="nav-text">分销渠道策略</span></a></li>
+            <li><a href="10促销策略.html"><img src="promo.svg" class="nav-icon" alt=""><span class="nav-text">促销策略</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>&copy; 2026</p>
+        <p>致谢LJM提供笔记</p>
+    </div>
+</aside>
+
+<button class="expand-btn" id="expandBtn" onclick="toggleSidebar()">
+    <img src="menu.svg" alt="展开">
+</button>
+
+<main class="main-content" id="mainContent">
+    <h1>一、市场营销导论</h1>
+    <hr>
+
+    <div class="toc-section">
+        <h2>1.市场营销学概述  P 3</h2>
+        <div class="toc-list">
+           <P><strong>MBO(目标管理)</strong>是企业的活动(过程)<br>
+            "经济人假设" 亚当·斯密   激励 X理论 Y理论</p>
+
+            <h3>(2)以顾客为中心的一个过程</h3>
+            <p>广泛意义上的市场营销，是指的是任何以营利或不以营利为目的的企业或组织适应或不断变化的环境，以及对变化的环境做出反应的动态过程<br>
+            市场营销注重市场需求 <br>
+            营销本质:吸引顾客,保留顾客 <br>
+            广义上，市场营销是一种通过创造和其他人交换价值。来实现个人和组织的需要和欲望的社会管理过程</p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>2.市场营销过程  P 5</h2>
+        <div class="toc-list">
+            <p>出发点：为顾客创造价值并建立顾客关系</p>
+            <h3>(1)理解市场和顾客需求  P 6</h3>
+            <table>
+                <thead><tr><th>比较详细</th><th>解释</th></tr></thead>
+                <tbody>
+                    <tr><td>需要(有限)</td><td>无明确指向性的满足</td></tr>
+                    <tr><td>欲望(无限指向性)</td><td>指的是得到基本需要的具体满足物的需要</td></tr>
+                    <tr><td>需求</td><td>对某个产品的购买欲望且有支付能力</td></tr>
+                </tbody>
+            </table>
+            <h4>(1.1)产品 商家和消费者之间的载体  P 6</h4>
+            <h4>(1.2)交换、交易和关系  P 8</h4>
+            <p>价值 <-引起-> 交换 <br>
+                当人们决定通过交换来满足其他需要和欲望的时，就产生了市场营销
+            </p>
+            <h3>(2)设计顾客导向的市场营销战略  P 10</h3>
+            <p>满足其需求 增加其价值 不断创新 适应市场需求</p>
+            <p>方法 <br>
+            1.研究顾客(问卷、数据采集、了解喜好、数据画像=>画像) 没有调查就没有顾客 <br>
+            2.选择目标市场(市场细分，找到自己的顾客) <br>
+            3.设计传递顾客价值(擅长为顾客创造价值、传递价值)</p>
+            <p>案例<br>
+            星巴克(第三空间) | 瑞幸、蜜雪(便宜、方便、好记、容易传播)<br>
+            奶茶店：价格、口味、包装设计、购买方式、促销</p>
+
+            <h4>(3) 制订整合营销计划和方案 通过4Ps将价值送到顾客手中</h4>
+            <p>4Ps:产品、价格、渠道、促销 同质化竞争通过价格粘性裂变扩充顾客 <br>
+            1.满足消费者的产品或服务
+                <br>2.指定一个合理的费用(定价)<br>
+            3.与目标顾客就该产品的利益进行沟通</p>
+            <h3>(5)获得顾客价值</h3>
+            <p>
+                1.建立顾客忠诚与维持<br>
+                2.增长顾客份额<br>
+                3.建立顾客权益
+            </p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>3.市场营销哲学的演进  P 13</h2>
+        <div class="toc-list">
+            <p>知识点=>无</p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>4.市场营销的产生和发展  P 18</h2>
+        <div class="toc-list">
+            <p>知识点=>无</p>
+        </div>
+    </div>
+
+    <h1><a href="index.html" class="toc-item">返回目录页</a></h1>
+
+</main>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="返回顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+</body>
+</html>

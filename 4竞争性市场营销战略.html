@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+<script>
+    // 立即恢复，无闪烁
+    if (localStorage.getItem('sidebarCollapsed') === '1') {
+        document.body.classList.add('sidebar-collapsed');
+    }
+</script>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <button class="toggle-btn" onclick="toggleSidebar()">
+            <img src="menu.svg" alt="菜单">
+        </button>
+        <span class="logo-text" onclick="toggleSidebar()">Dream</span>
+        <span class="system-time" id="systemTime"></span>
+    </div>
+
+    <nav class="sidebar-nav">
+        <ul>
+            <li><a href="index.html"><img src="home.svg" class="nav-icon" alt=""><span class="nav-text">首页</span></a></li>
+            <li><a href="1市场营销导论.html"><img src="book.svg" class="nav-icon" alt=""><span class="nav-text">市场营销导论</span></a></li>
+            <li><a href="2市场营销环境.html"><img src="env.svg" class="nav-icon" alt=""><span class="nav-text">市场营销环境</span></a></li>
+            <li><a href="3消费者行为分析.html"><img src="consumer.svg" class="nav-icon" alt=""><span class="nav-text">消费者行为分析</span></a></li>
+            <li class="active"><a href="4竞争性市场营销战略.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">竞争战略</span></a></li>
+            <li><a href="5市场调查与预测.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">市场调查与预测</span></a></li>
+            <li><a href="6目标市场营销战略.html"><img src="target.svg" class="nav-icon" alt=""><span class="nav-text">目标市场营销战略</span></a></li>
+            <li><a href="7产品策略.html"><img src="box.svg" class="nav-icon" alt=""><span class="nav-text">产品策略</span></a></li>
+            <li><a href="8定价策略.html"><img src="price.svg" class="nav-icon" alt=""><span class="nav-text">定价策略</span></a></li>
+            <li><a href="9分销渠道策略.html"><img src="truck.svg" class="nav-icon" alt=""><span class="nav-text">分销渠道策略</span></a></li>
+            <li><a href="10促销策略.html"><img src="promo.svg" class="nav-icon" alt=""><span class="nav-text">促销策略</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>&copy; 2026</p>
+        <p>致谢LJM提供笔记</p>
+    </div>
+</aside>
+
+<button class="expand-btn" id="expandBtn" onclick="toggleSidebar()">
+    <img src="menu.svg" alt="展开">
+</button>
+
+<main class="main-content" id="mainContent">
+    <h1>竞争性市场营销战略</h1>
+    <hr>
+
+    <div class="toc-section">
+        <h2>1.竞争者分析 P 79</h2>
+        <div class="toc-list">
+            <h3>(1)识别竞争者</h3>
+            <p>行业：同一类产品可相互替代 | 业务范围(市场) <br>
+            行业：百事、可口 业务范围：康师傅</p>
+            <p>eg <strong>校园咖啡</strong><br>
+            行业(同类)：瑞幸、星巴克、库迪咖啡 <br>
+            市场(同需求) 脉动、东鹏特饮 <br>
+            潜在：无人售卖咖啡机、食堂水吧</p>
+
+            <h3>(2)评估竞争者 P 82</h3>
+            <p><strong>SWOT 态势分析法(内外部环境分析)</strong> <br>
+            企业内部：S、W(优势、劣势) 从企业自身角度分析 <br>
+            企业外部：O、T(机会、危机)</p>
+            <p><strong>eg瑞幸案例</strong><br>
+                行业危机:19年瑞幸财务造假 42亿->3亿 失去顾客、失去投资者 <br>
+            转型：21年瑞幸联动椰树(土到极致即是潮) <br>
+            涅槃:23年酱香拿铁(茅台、瑞幸) 向下开市场、向上抱大哥 起死回生</p>
+            <p><strong>SWOT分析瑞幸</strong> <br>
+            S知名度、消费者接受程度 <br>
+            W财务造假、有大批赔偿费用 <br>
+            O中国人口基数大，市场潜力巨大 <br>
+            扭转型战略(WO)摆明态度、签约谷爱凌、合作椰云拿铁、瑞幸小程序、奶咖结合 <br>
+            T威胁：竞争对手增加、价格站引发利润下滑</p>
+            <p>
+                茅台：(1)高端白酒 技术 <br>
+                (2)礼品、场景（商名）=>稳定性
+            </p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>2.企业竞争战略</h2>
+        <div class="toc-list">
+            <p><strong>迈克尔·波特(竞争战略之父)</strong></p>
+            <h3>(1)基本竞争战略 P 86</h3>
+            <table>
+                <thead><tr><td>战略</td><td>定义</td><td>案例</td></tr></thead>
+                <tbody>
+                    <tr>
+                        <td>成本领先战略</td>
+                        <td><p>成本领先战略是指通过有效途径，<br>使企业的全部成本低于竞争对手的成本，<br>以获得同行业平均水平以上的利润</p></td>
+                        <td>
+                            <p>
+                                <strong>ONE:"穷人"的超市——奥格</strong><br>
+                                1.自营品牌 <br>
+                                2.减少了sku数量 <br>
+                                3.减少了经营面积，人力
+                            </p>
+                            <p>
+                                <strong>TOW:星巴克：第三空间，瑞幸在卖一种“高性价比的咖啡获取方式”</strong><br>
+                                <strong>瑞幸</strong>去掉高价或门店模式 “小店+外卖+自提”模式 | 高度标准化数字化运营
+                            </p>
+                            <p>
+                                <strong>THREE:廉航</strong><br>
+                                1.春秋航空空间压缩 <br>
+                                2.标品：将人安全送到目的地
+                            </p>
+                            <p>
+                                <strong>FOUR:小米</strong>最初战略手机卖1000 小米卖999 <br>
+                                注意：1. 市场是有需求(有大市场) | 2.服务产品(差异化，eg:瑞幸、星巴克) | <br>3.关注市场变化(应变转变) | 4.创新技术 <br>
+                                要点：1.价格低、消费者意愿大 | 2.成本低、产品卖了有利润赚
+                            </p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>差异化战略</td>
+                        <td>是指为企业产品与竞争对手产品有明显区别<br>形成狱中不同的特点而采取的战略</td>
+                        <td>
+                            <p>
+                                独特的设计 eg 苹果 <br>
+                                独特的技术 eg 华为芯片 海底捞<br>
+                                独特的功能 eg 特仑苏  shake shack 汉堡快餐<br>
+                                独特的服务 eg 海底捞<br>
+                                品牌独立性<br>
+                                特仑苏 喝/送人<br>
+                            </p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>集中性战略</td>
+                        <td>是指企业把经营的重点目标放在某一特定购买者集团，<br>
+                        或某种特殊用途的产品，或某一特定地区上，<br>
+                            建立企业的竞争优势极其市场地位</td>
+                        <td>
+                            <p>
+                                <strong>蕉下</strong><br>
+                                1.城市年轻女性，日常防晒，旅游、通勤 <br>
+                                2.产品：防晒伞、防晒衣、防晒帽
+                            </p>
+                            <p>
+                                <strong>联合利华</strong> <br>
+                                1.企业集中化(降低经营成本)<br>
+                                2.产品集中化<br>
+                                3.品牌集中化<br>
+                                4.厂址集中化
+                            </p>
+                            <p>
+                                <strong>元气森林:聚焦“年轻人+健康需求”</strong><br>
+                                1.产品上 0糖0脂0卡；包装上，迎合年轻人审美<br>
+                                2.渠道上，年轻人高频接触场景(便利店、电商)
+                            </p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <h4><strong>补充</strong></h4>
+            <p><strong>规模经济的采购与供应链优势</strong> <br>
+            1.规模经济：成本降低<br>
+                2.规模不经济(管理层级增多、信息传递失真、业务类型增多)：初期表现不明显(增长缓慢，增收不增利)</p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>3.平衡顾客导向和竞争导向=>无</h2>
+    </div>
+
+    <h1><a href="index.html" class="toc-item">返回目录页</a></h1>
+
+</main>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="返回顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+</body>
+</html>

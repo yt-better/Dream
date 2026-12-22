@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+<script>
+    // 立即恢复，无闪烁
+    if (localStorage.getItem('sidebarCollapsed') === '1') {
+        document.body.classList.add('sidebar-collapsed');
+    }
+</script>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <button class="toggle-btn" onclick="toggleSidebar()">
+            <img src="menu.svg" alt="菜单">
+        </button>
+        <span class="logo-text" onclick="toggleSidebar()">Dream</span>
+        <span class="system-time" id="systemTime"></span>
+    </div>
+
+    <nav class="sidebar-nav">
+        <ul>
+            <li><a href="index.html"><img src="home.svg" class="nav-icon" alt=""><span class="nav-text">首页</span></a></li>
+            <li><a href="1市场营销导论.html"><img src="book.svg" class="nav-icon" alt=""><span class="nav-text">市场营销导论</span></a></li>
+            <li><a href="2市场营销环境.html"><img src="env.svg" class="nav-icon" alt=""><span class="nav-text">市场营销环境</span></a></li>
+            <li><a href="3消费者行为分析.html"><img src="consumer.svg" class="nav-icon" alt=""><span class="nav-text">消费者行为分析</span></a></li>
+            <li><a href="4竞争性市场营销战略.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">竞争战略</span></a></li>
+            <li><a href="5市场调查与预测.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">市场调查与预测</span></a></li>
+            <li><a href="6目标市场营销战略.html"><img src="target.svg" class="nav-icon" alt=""><span class="nav-text">目标市场营销战略</span></a></li>
+            <li  class="active"><a href="7产品策略.html"><img src="box.svg" class="nav-icon" alt=""><span class="nav-text">产品策略</span></a></li>
+            <li><a href="8定价策略.html"><img src="price.svg" class="nav-icon" alt=""><span class="nav-text">定价策略</span></a></li>
+            <li><a href="9分销渠道策略.html"><img src="truck.svg" class="nav-icon" alt=""><span class="nav-text">分销渠道策略</span></a></li>
+            <li><a href="10促销策略.html"><img src="promo.svg" class="nav-icon" alt=""><span class="nav-text">促销策略</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>&copy; 2026</p>
+        <p>致谢LJM提供笔记</p>
+    </div>
+</aside>
+
+<button class="expand-btn" id="expandBtn" onclick="toggleSidebar()">
+    <img src="menu.svg" alt="展开">
+</button>
+
+<main class="main-content" id="mainContent">
+    <h1>七、产品策略</h1>
+    <hr>
+
+    <div class="toc-section">
+        <h2>1.产品整体概念</h2>
+        <div class="toc-list">
+            <p>产品策略：有形产品、无形服务  P 141</p>
+            <h3>(1)产品及产品整体概念</h3>
+            <p>洋葱模型:核心产品(外观、包装、质量规格)、形式产品、期望产品、延伸产品(月饼、过年礼品)、潜在产品</p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>2.产品组合策略</h2>
+        <div class="toc-list">
+            <h3>(1)产品组合及相关概念 P 146</h3>
+            <p>
+                组合策略:根据企业内外条件和市场需求进行组合 <br>
+                产品线:产品大类(eg:宝马系列 7系；丰田) <br>
+            </p>
+            <p><strong>案例:李宁——曾经的国货之光为何进入中年危机？</strong> <br>
+            1.品牌策略不够清晰(更换logo、代言人、广告语) <br>
+            2.高端化受阻 <br>
+            3.为了清库存，导致价格体系混乱
+            </p>
+            <h3>(2)产品组合的宽度、长度、深度和关联度 P 146</h3>
+            <table>
+                <thead>
+                    <tr><th>产品组合</th><th>案例</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>宽度</td><td>格力:空调、冰箱、洗衣机、热水器、手机(宽度5)</td>
+                        <td>长度</td><td>房地产行业(住宅的房地产声明、商用房地产项目) |(长度2)</td>
+                        <td>深度</td><td>佳洁士牙膏:假设有三种规格、两种配方，则深度为6</td>
+                        <td>关联度</td><td>黄焖鸡米饭套餐，赠送一杯鲜榨豆浆</td>
+                        <td>eg保洁公司</td><td>宽度:洗发露、牙膏 <br>长度:洗发露包括飘柔、海飞丝 <br>深:飘柔包含家庭装、瓶装</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>3.产品生命周期 P 150</h2>
+        <div class="toc-list">
+            <p>投入:低价,宣传(嘀嘀打车、瑞幸) <br>
+            成熟期:国民认知高(老干妈)</p>
+            <h3>(2)产品声明周期各个阶段</h3>
+            <table>
+                <thead>
+                    <tr><th>期间</th><th>特点</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>投入期</td><td>“短”时间短</td></tr>
+                    <tr><td>成长期</td><td>“好”质量好</td></tr>
+                    <tr><td>成熟期</td><td>“优”核心优势</td></tr>
+                    <tr><td>衰退期</td><td>"转"转移区域</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>4.新产品开发策略</h2>
+        <div class="toc-list">
+            <p>P 154</p>
+            <p>1.对现有产品进行改革(尿不湿) <br>
+            2.扩大现有产品的花色和品种(芬达、美年达、可口) <br>
+            3.扩大产品线(卖牙膏牙刷 佳洁士)<br>
+            4.仿制 <br>5.多样化新产品策略</p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>5.产品品牌与包装策略</h2>
+        <div class="toc-list">
+            <p>轮空 P 163</p>
+        </div>
+    </div>
+    <h1><a href="index.html" class="toc-item">返回目录页</a></h1>
+
+</main>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="返回顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+</body>
+</html>

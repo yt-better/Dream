@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+<script>
+    // 立即恢复，无闪烁
+    if (localStorage.getItem('sidebarCollapsed') === '1') {
+        document.body.classList.add('sidebar-collapsed');
+    }
+</script>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <button class="toggle-btn" onclick="toggleSidebar()">
+            <img src="menu.svg" alt="菜单">
+        </button>
+        <span class="logo-text" onclick="toggleSidebar()">Dream</span>
+        <span class="system-time" id="systemTime"></span>
+    </div>
+
+    <nav class="sidebar-nav">
+        <ul>
+            <li><a href="index.html"><img src="home.svg" class="nav-icon" alt=""><span class="nav-text">首页</span></a></li>
+            <li><a href="1市场营销导论.html"><img src="book.svg" class="nav-icon" alt=""><span class="nav-text">市场营销导论</span></a></li>
+            <li><a href="2市场营销环境.html"><img src="env.svg" class="nav-icon" alt=""><span class="nav-text">市场营销环境</span></a></li>
+            <li><a href="3消费者行为分析.html"><img src="consumer.svg" class="nav-icon" alt=""><span class="nav-text">消费者行为分析</span></a></li>
+            <li><a href="4竞争性市场营销战略.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">竞争战略</span></a></li>
+            <li><a href="5市场调查与预测.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">市场调查与预测</span></a></li>
+            <li  class="active"><a href="6目标市场营销战略.html"><img src="target.svg" class="nav-icon" alt=""><span class="nav-text">目标市场营销战略</span></a></li>
+            <li><a href="7产品策略.html"><img src="box.svg" class="nav-icon" alt=""><span class="nav-text">产品策略</span></a></li>
+            <li><a href="8定价策略.html"><img src="price.svg" class="nav-icon" alt=""><span class="nav-text">定价策略</span></a></li>
+            <li><a href="9分销渠道策略.html"><img src="truck.svg" class="nav-icon" alt=""><span class="nav-text">分销渠道策略</span></a></li>
+            <li><a href="10促销策略.html"><img src="promo.svg" class="nav-icon" alt=""><span class="nav-text">促销策略</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>&copy; 2026</p>
+        <p>致谢LJM提供笔记</p>
+    </div>
+</aside>
+
+<button class="expand-btn" id="expandBtn" onclick="toggleSidebar()">
+    <img src="menu.svg" alt="展开">
+</button>
+
+<main class="main-content" id="mainContent">
+    <h1>六、目标市场营销战略</h1>
+    <hr>
+
+    <div class="toc-section">
+        <h2>1.市场细分策略 S</h2>
+        <div class="toc-list">
+            <p><strong>STP三部曲 P 119</strong></p>
+            <p>市场营销=STP(市场细分、目标细分、市场定位)+4Ps(产品、价格、渠道、促销)</p>
+            <h3>案例</h3>
+            <p>瑞幸 在不同的消费场景下顾客的需求 提神、方便、社交、价格</p>
+            <p>泡泡马特 四大IP  抓的不是“儿童玩具市场”抓住的年轻人的情绪消费，收藏消费，IP认同和交友分享<strong>拍短片、线上线下服务</strong></p>
+            <h3>(1)市场细分的含义和作用</h3>
+            <p>市场分析的作用 <br>
+            1.发现机会；重新理解顾客(重新理解顾客比发明新品更快找到机会) <br>
+            2.制定营销组合：同样咖啡，两套4P | (1)价格敏感大学生：产品好喝、稳定、不贵；促销 校园大使；(2)高端商务人群:质量、品牌调性
+                <br>3.有助于中小工商企业开发和占领市场 <br>
+            4.有利于提高经济经济效益和社会效益，促进市场经济发展</p>
+            <h3>(2)市场细分的原则与标准</h3>
+            <p><strong>市场细分 P 121</strong> <br>
+                <strong>原则(方法)</strong><br>
+                1.可衡量性:规模、购买力、需求特征能被测量 <br>
+                2.可占领性:值得进入，且企业有能力获得竞争优势<br>
+                3.可接近性:能通过有效渠道触达这个人群<br>
+                4.稳定性:在一定时期内容需求相对稳定，不是昙花一现<br>
+                <strong>标准：地理环境、人口状况、消费者心理、购买行为</strong>
+            </p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>2.目标市场选择策略 T</h2>
+        <div class="toc-list">
+            <h3>(1)目标市场选择的模式 P 126</h3>
+            <p>
+                简介:目标市场的五种模式；需求、资源等等,小米su7卖给谁 <br>
+                <strong>eg:麦当劳案例的标准化</strong>:产地、种植、大小、形状、油炸7min、食盐4g <br>
+                目标市场：便捷、快、零惊喜
+            </p>
+
+            <table>
+                <thead>
+                    <tr><th>目标市场的五种模式</th><th>定义</th><th>案例</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>密集单一市场</td>
+                        <td>选择一个细分市场、<br>只做一类产品、<br>只服务一类人 <br> (起步创业、微小企业)</td>
+                        <td>泡泡马特(最初)先抓年轻人的潮玩、收藏<br>IP情绪价值和社交分享的需求</td>
+                    </tr>
+                    <tr>
+                        <td>有选择的专门化</td>
+                        <td>挑几个值得做的</td>
+                        <td>一家教育机构同时选择三个市场(大学生考研、职场考证、中小学教育) <br>
+                        瑞幸：在多个有价值的市场中布局，面对不同的人群<br>
+                        优点:不同市场可相互带动 | 缺点:管理难度更高</td>
+                    </tr>
+                    <tr>
+                        <td>产品专门化</td>
+                        <td>一种产品卖给不同的人</td>
+                        <td>大疆无人机：核心一种产品应用市场很多<br>
+                        校园版“低糖能量棒”<br>
+                            <strong>优点和风险</strong>
+                        优点：1.在某一产品上形成技术/供应链优势 <br>
+                            2.产品专业形象强，可通过统一产品兼容更多个市场</td>
+                    </tr>
+                    <tr>
+                        <td>市场专门化</td>
+                        <td>认准一类人，提供一整套</td>
+                        <td>1.小米：围绕“科技性价比人群” <br>2.耐克:围绕”运动人群“提供一套产品服务 <br>
+                        优点：深度绑定一类人群，复购忠诚度高 <br>风险：一旦这个人群个体需求萎缩，多条产品线会同时会受影响
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>完全覆盖市场</td>
+                        <td>尽可能服务更多人</td>
+                        <td>比亚迪:王朝系列、海洋系列、仰望U8  销量大、价格优<br>
+                        1.自研电池(成本、供应商) <br>
+                            2.构建垂直一体化模式(自有锂矿->加工制造->造车->销售) <br>
+                        优点：规模大、抗风险、品牌影响大、规模大 <br>
+                        风险：品牌模糊、盲目扩张、管理难度大、资源要求高 <br>
+                        反面(李宁)/正面(安踏) 主品牌影响、详细分层、定位明确</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>3.市场定位策略 P</h2>
+        <div class="toc-list">
+            <h3>(3)市场定位策略 P 131</h3>
+            <p>
+                定位关键词：清楚、独特、有价值 <br>
+                好定位、拆分四要素：顾客、使用场景、差异点、核心价值<br>
+                定位公式：我们是为______，设计的____,帮助他后______
+            </p>
+
+            <table>
+                <thead>
+                    <tr><th>市场定位策略</th><th>定义</th><th>案例</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>市场领先者定位策略</td>
+                        <td>是指企业选择的目标市场尚未被竞争者发现 <br> 企业率先进入市场,<br>抢先占领市场的策略</td>
+                        <td>
+                            联系、大疆、可口可乐 <br>
+                            领先者要做的事情:扩大市场需求，保护市场份额、持续创新 <br>
+                            定位重点:可靠、专业、规模大
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>市场挑战者定位策略</td>
+                        <td>是指企业把市场位置定在竞争者的附近，<br>与在市场上占据支配地位的，<br>
+                            即最强的竞争对手“对着干”，<br>并最终把对方赶下现在的市场位置，<br>让本企业代取而代之的市场定位策略</td>
+                        <td>
+                            有野心、有资源、有差异、敢改变竞争规则 <br>
+                            百事可乐、瑞幸(不打空间、打变革)
+                            打年轻化、打高端日常、app,外卖(优惠高)、自取
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>跟随竞争者定位战略</td>
+                        <td>是指企业发现目标市场竞争者充斥，<br>
+                        已座无虚席，<br>
+                        而市场需求潜力又很大，<br>
+                        企业跟随竞争者计入市场,<br>
+                        与竞争者处在一个位置上的策略 <br>
+                            <strong>借鉴、不一定用、学习成功经验</strong>
+                        </td>
+                        <td>
+                            校园奶茶 <br>
+                            1.模仿行业成功模式、自控制成本 <br>
+                            2.学产品设计、服务不同区域<br>
+                            3.传播相似、人群小<br>
+                            4.价格、服务小幅度差异化<br>
+                            5.避免和领先者正面冲突
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>市场补缺者定位策略</td>
+                        <td>市场不一定大(但需求很真实)<br>人群不一定多(但痛点很强)<br>品牌不一定知道(但目标顾客很需要)</td>
+                        <td>
+                            儿童裤子长、大码服装、<br>
+                            银发受众人群足力健、宠物服务殡葬
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                <strong>USP理论  向消费者说一个独特</strong> <br>
+                oppo充电5分钟通话两小时 <br>
+                士力架“横扫饥饿，做回自己” <br>
+                怕上火、和王老吉   斯舒达 治胃病
+            </p>
+        </div>
+    </div>
+
+    <h1><a href="index.html" class="toc-item">返回目录页</a></h1>
+
+</main>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="返回顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+</body>
+</html>

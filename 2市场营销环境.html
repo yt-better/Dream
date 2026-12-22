@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+<script>
+    // 立即恢复，无闪烁
+    if (localStorage.getItem('sidebarCollapsed') === '1') {
+        document.body.classList.add('sidebar-collapsed');
+    }
+</script>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <button class="toggle-btn" onclick="toggleSidebar()">
+            <img src="menu.svg" alt="菜单">
+        </button>
+        <span class="logo-text" onclick="toggleSidebar()">Dream</span>
+        <span class="system-time" id="systemTime"></span>
+    </div>
+
+    <nav class="sidebar-nav">
+        <ul>
+            <li><a href="index.html"><img src="home.svg" class="nav-icon" alt=""><span class="nav-text">首页</span></a></li>
+            <li><a href="1市场营销导论.html"><img src="book.svg" class="nav-icon" alt=""><span class="nav-text">市场营销导论</span></a></li>
+            <li class="active"><a href="2市场营销环境.html"><img src="env.svg" class="nav-icon" alt=""><span class="nav-text">市场营销环境</span></a></li>
+            <li><a href="3消费者行为分析.html"><img src="consumer.svg" class="nav-icon" alt=""><span class="nav-text">消费者行为分析</span></a></li>
+            <li><a href="4竞争性市场营销战略.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">竞争战略</span></a></li>
+            <li><a href="5市场调查与预测.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">市场调查与预测</span></a></li>
+            <li><a href="6目标市场营销战略.html"><img src="target.svg" class="nav-icon" alt=""><span class="nav-text">目标市场营销战略</span></a></li>
+            <li><a href="7产品策略.html"><img src="box.svg" class="nav-icon" alt=""><span class="nav-text">产品策略</span></a></li>
+            <li><a href="8定价策略.html"><img src="price.svg" class="nav-icon" alt=""><span class="nav-text">定价策略</span></a></li>
+            <li><a href="9分销渠道策略.html"><img src="truck.svg" class="nav-icon" alt=""><span class="nav-text">分销渠道策略</span></a></li>
+            <li><a href="10促销策略.html"><img src="promo.svg" class="nav-icon" alt=""><span class="nav-text">促销策略</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>&copy; 2026</p>
+        <p>致谢LJM提供笔记</p>
+    </div>
+</aside>
+
+<button class="expand-btn" id="expandBtn" onclick="toggleSidebar()">
+    <img src="menu.svg" alt="展开">
+</button>
+
+<main class="main-content" id="mainContent">
+    <h1>二、市场营销环境</h1>
+    <hr>
+
+    <div class="toc-section">
+        <h2>1.市场营销环境分析的内容与作用 P23</h2>
+        <div class="toc-list">
+            <h3>(1)市场营销环境的含义</h3>
+            <p>方法:宏观(PEST)、波特五力模型(中观、行业)、SWOT(内外部环境) <br>
+            P政治 E经济 S社会 T技术 外部环境 <br>
+            围观环境:检查内部资源</p>
+            <h3>(2)市场营销环境的特点 变化不稳定(环境) (资源有限、稀缺)</h3>
+            <p>
+                TiTok 不卖国求荣 不从制度性让步换取市场 政治环境<br>
+                大势所趋、国之交在于家
+            </p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>2.宏观营销环境 P 25</h2>
+        <div class="toc-list">
+            <p>社会角度:(银发经济)老龄化社会 养老院到大众点评</p>
+            <h3>(2)经济环境 湘钢智慧工厂转型 P 29</h3>
+            <h3>(3)科学技术的发展直接影响企业的经济活动 迪士尼乐园 P 37</h3>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>3.围观营销环境</h2>
+        <p>种植->批发高(n级)->超市->消费者 <br>
+        其价值：加强对品牌和顾客的体验的控制</p>
+        <div class="toc-list">
+            <h3>(1)营销中介 P 41</h3>
+            <p>前向一体化 <br>
+            企业由原来只在产业链上游当“供应”,逐渐往下游扩展，进入分销、零售、甚至直面消费者的环节(直播平台)</p>
+            <p>eg:苹果销售 <br>
+            自己开apple store 零售店和在线商店售后服务体系 <br>
+            控制产品的销售价格客户体验，品牌(苹果公司、形象)</p>
+            <p>eg:特斯拉 <br>
+            直营门店和官网销售节省了中间成本 收集一手数据改善商品</p>
+            <p>选地:eg:星巴克“堵门杀” 优衣库 曝光商品 试衣间 泡泡马特 “转交遇到爱”</p>
+            <p>前向一体化优势<br>
+            1.掌握渠道(不在被中间商卡脖子)<br>
+            2.提高利润率(减少中间环节) <br>
+            3.更直接接触顾客(创业可知顾客喜好) <br>
+            4.强化品牌控制(价格、服务、门店体感、售后等都更加统一)</p>
+            <p>问题：考虑企业能把下游做好吗 <br>
+            eg：租金、选址、招聘、培训、装修、平数等等</p>
+
+            <h3>(3)公众(向上、自然) P 42</h3>
+            <p>始祖鸟炸山现场“亚洲水塔” <br>
+            社会关心能不能做 在哪做 行为在具体的情景中评价 <br>
+            争议:环保与文化文明双重碰撞、生态脆弱性质弱、文化尊重缺失、编码和解释不一致 <br>
+            编码:致敬自然   |  解码：破坏自然 <br>
+            最终取决于公众接收到是什么 不要让信息失真</p>
+            <p>
+                海底捞卫生事件 <br>
+                进行变革、第一时间声明并改进 <br>
+                明厨亮灶
+            </p>
+            <h4>(4)内部营销环境 P 43</h4>
+            <p>人员、宿舍、企业文化、组织结构 <br>
+            管理层级<br>
+            信息：延迟、偏差、缺失 <br>
+            主观理解偏差、客观(外界影响) <br>
+            人员例子: 霸王茶姬联名爆单 人不够</p>
+
+            <h3>(5)顾客 P 44</h3>
+            <p>健身房、体验、单间、气味、卫生 <br>
+            建立关联->和群->营销 <br>
+            过去：物以类聚 一生一次 <br>
+            现在：人以群分 一生一世</p>
+
+            <h3>(6)竞争者 P 45</h3>
+            <p>竞争近视症 近看到同一行业的竞争对手 <br>
+            KTV、拼豆 麦当劳(外卖、肯德基)</p>
+            <p>竞争同心圆模式</p>
+            <p>1.品牌竞争者(统一VS康师傅) | (瑞幸VS库迪咖啡) 近视眼营销  :竞争本质零和博弈   同产品的不同品牌 <br>
+            2.产品形式竞争者 相同需求，形式不同(eg飞机vs高铁);顾客看重不是一种固定产品，而是一个解决方案(咖啡、饮料、自制冲泡、物理外用提神)
+                <br>3.普通竞争者 满足需求的不同产品(奶茶VS游戏皮肤) 启示:关注需求本质的争夺，非产品形式 不同服务满足相同的需求
+                <br>4.愿望竞争者 核心:用户对时间、金钱、注意力这三类稀缺资源的争夺 不同服务满足不同需求 关注终极竞争维度
+            </p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>4.市场营销环境分析与营销对策</h2>
+        <div class="toc-list">
+            <p>知识点=>无</p>
+        </div>
+    </div>
+
+    <h1><a href="index.html" class="toc-item">返回目录页</a></h1>
+
+</main>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="返回顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+</body>
+</html>

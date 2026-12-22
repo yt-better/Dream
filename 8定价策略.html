@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+<script>
+    // 立即恢复，无闪烁
+    if (localStorage.getItem('sidebarCollapsed') === '1') {
+        document.body.classList.add('sidebar-collapsed');
+    }
+</script>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <button class="toggle-btn" onclick="toggleSidebar()">
+            <img src="menu.svg" alt="菜单">
+        </button>
+        <span class="logo-text" onclick="toggleSidebar()">SIIU</span>
+        <span class="system-time" id="systemTime"></span>
+    </div>
+
+    <nav class="sidebar-nav">
+        <ul>
+            <li><a href="index.html"><img src="home.svg" class="nav-icon" alt=""><span class="nav-text">首页</span></a></li>
+            <li><a href="1市场营销导论.html"><img src="book.svg" class="nav-icon" alt=""><span class="nav-text">市场营销导论</span></a></li>
+            <li><a href="2市场营销环境.html"><img src="env.svg" class="nav-icon" alt=""><span class="nav-text">市场营销环境</span></a></li>
+            <li><a href="3消费者行为分析.html"><img src="consumer.svg" class="nav-icon" alt=""><span class="nav-text">消费者行为分析</span></a></li>
+            <li><a href="4竞争性市场营销战略.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">竞争战略</span></a></li>
+            <li><a href="5市场调查与预测.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">市场调查与预测</span></a></li>
+            <li><a href="6目标市场营销战略.html"><img src="target.svg" class="nav-icon" alt=""><span class="nav-text">目标市场营销战略</span></a></li>
+            <li><a href="7产品策略.html"><img src="box.svg" class="nav-icon" alt=""><span class="nav-text">产品策略</span></a></li>
+            <li  class="active"><a href="8定价策略.html"><img src="price.svg" class="nav-icon" alt=""><span class="nav-text">定价策略</span></a></li>
+            <li><a href="9分销渠道策略.html"><img src="truck.svg" class="nav-icon" alt=""><span class="nav-text">分销渠道策略</span></a></li>
+            <li><a href="10促销策略.html"><img src="promo.svg" class="nav-icon" alt=""><span class="nav-text">促销策略</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>&copy; 2026</p>
+        <p>致谢LJM提供笔记</p>
+    </div>
+</aside>
+
+<button class="expand-btn" id="expandBtn" onclick="toggleSidebar()">
+    <img src="menu.svg" alt="展开">
+</button>
+
+<main class="main-content" id="mainContent">
+    <h1>八、定价策略</h1>
+    <hr>
+
+    <div class="toc-section">
+        <h2>1.影响企业定价的因素 P 176</h2>
+        <div class="toc-list">
+            <p>轮空</p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>2.定价方法</h2>
+        <div class="toc-list">
+            <p>轮空</p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>3.企业定价策略</h2>
+        <div class="toc-list">
+            <h3>(1)新产品定价策略 P 190</h3>
+            <p>折扣定价、地区定价、心理定价、差别定价</p>
+            <p>1.撇油定价 四个条件<br>
+                产品有明显创新或差异化 <br>
+                早期用户愿为技术/体验/身份抉择 <br>
+                竞争者短期内不易快速模仿 <br>
+                产品谁掌握谁价高 <br>
+                eg 苹果手机、华为 <br>
+                2.渗透定价 eg(小米、红米价格低) <br>
+                优点:快速吸引消费者，打开市场 <br>
+                缺点:企业被压缩 | 消费者成为“等等”党心理 | 品牌被低价标签锁死 | 行业进入恶性价格战 | 中小企业被挤出市场
+            </p>
+            <h3>(2)折扣定价策略 P 191</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>策略</th><th>案例</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>现金折扣</td>
+                        <td>10天内付款享2%优惠,30天内全价</td>
+                    </tr>
+                    <tr>
+                        <td>数量折扣</td>
+                        <td>批发、山姆</td>
+                    </tr>
+                    <tr>
+                        <td>功能折扣</td>
+                        <td>经消商/零售商(李宁)</td>
+                    </tr>
+                    <tr>
+                        <td>季节折扣</td>
+                        <td>季节性强的产品反季节买</td>
+                    </tr>
+                    <tr>
+                        <td>促销折扣</td>
+                        <td>618，双11，直播间秒杀，平台卷</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3>(3)地区定价策略</h3>
+            <p>运输成本、租金成本、消费能力、竞争强度、紧急程度</p>
+            <p>
+                1.FOB原产地定价:到地之前卖方承担;有地区差价<br>
+                2.统一交货定价:对远方客户运费有好处 <br>
+                3.分区定价:佛山沙发发到 广州VS哈尔滨 <br>
+                4.基点定价:常见于钢铁、水泥、建材 <br>
+                5.免收运费定价:满价包邮、全员免运费卷
+            </p>
+            <h3>(4)心理定价策略 P 194</h3>
+            <table>
+                <thead>
+                <tr><th>策略</th><th>特点</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>尾数定价策略</td>
+                        <td>给大众消费、价格敏感型、促销品、感觉划算</td>
+                    </tr>
+                    <tr>
+                        <td>整数定价策略</td>
+                        <td>体面</td>
+                    </tr>
+                    <tr>
+                        <td>声望定价策略</td>
+                        <td>高价=身份、高价=高品质(茅台、爱马仕、劳力士)</td>
+                    </tr>
+                    <tr>
+                        <td>习惯定价策略</td>
+                        <td>心里习惯(茅台)</td>
+                    </tr>
+                    <tr>
+                        <td>招徕定价策略</td>
+                        <td>优点：增加销售额 <br>风险：只买低价，企业亏损 | 品质差|宣传低价却买不到</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>(5)差别定价策略 P 194</h3>
+            <p>1.对不同的顾客群制定不同的价格 杀熟、儿童半价等等 <br>
+            2.对不同改良程度的同类产品制定不同的价格 小米su7  标准 | max | pro max <br>
+            3.对不同地理区域制定不同的价格 一二线城市价格不同 <br>
+            4.对不同时间制定不同价格 季节、高峰期  deepseek(API定价)</p>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>4.价格变动与企业对策</h2>
+        <div class="toc-list">
+            <p>暂无</p>
+        </div>
+    </div>
+
+    <h1><a href="index.html" class="toc-item">返回目录页</a></h1>
+
+</main>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="返回顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+</body>
+</html>
